@@ -1,5 +1,6 @@
-**Functional Dependencies**
 
+**Functional Dependencies**
+---
 If a column can be used to determine the value of another clumn then its called functional dependencie
 
 There are various types of functional depedencies. 
